@@ -2629,13 +2629,15 @@ void FUN_00401110(void)
 
 // WARNING: Globals starting with '_' overlap smaller symbols at the same address
 
-void FUN_00401230(void)
+// Dynamic initializer for the 5-element economyDiffStr label array,
+// consumed by GameLogic::setEconomyDifficulty(int).
+void _dynamic_initializer_for__economyDiffStr__(void)
 
 {
   void *local_10;
   undefined *puStack_c;
   undefined4 local_8;
-  
+
   local_8 = 0xffffffff;
   puStack_c = &DAT_005b15b8;
   local_10 = ExceptionList;
