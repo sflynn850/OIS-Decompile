@@ -2716,14 +2716,16 @@ void FUN_004014f0(void)
 
 
 
-void FUN_00401760(void)
+// Dynamic initializer for the g_inputConfiguration global, lazily
+// constructing the InputConfiguration singleton on first use.
+void _dynamic_initializer_for__g_inputConfiguration__(void)
 
 {
   InputConfiguration *this;
   void *local_10;
   undefined *puStack_c;
   undefined4 local_8;
-  
+
   local_8 = 0xffffffff;
   puStack_c = &DAT_005be4bf;
   local_10 = ExceptionList;
