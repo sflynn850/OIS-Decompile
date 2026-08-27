@@ -8886,7 +8886,7 @@ void __thiscall std::_Uninitialized_backout_al<>::~_Uninitialized_backout_al<>(_
 void __thiscall std::_Uninitialized_backout_al<>::~_Uninitialized_backout_al<>(_Uninitialized_backout_al<> *this);
 void __thiscall std::_Uninitialized_backout_al<>::~_Uninitialized_backout_al<>(_Uninitialized_backout_al<> *this);
 _Tree_node<> * __thiscall std::_Tree_comp_alloc<>::_Buynode<>(_Tree_comp_alloc<> *this,piecewise_construct_t *param_1,tuple<> *param_2,tuple<> *param_3);
-undefined4 * __thiscall FUN_004807e0(void *this,undefined4 *param_1,pair<> *param_2,_Tree_node<> *param_3);
+undefined4 * __thiscall std__Tree_Insert_hint(void *this,undefined4 *param_1,pair<> *param_2,_Tree_node<> *param_3);
 void __fastcall Catch_All@00480dab(_Tree<> *param_1);
 _Tree_node<> * __thiscall std::_Tree_comp_alloc<>::_Buynode<>(_Tree_comp_alloc<> *this,piecewise_construct_t *param_1,tuple<> *param_2,tuple<> *param_3);
 void __fastcall Catch_All@00480e3a(_Tree_comp_alloc<> *param_1);

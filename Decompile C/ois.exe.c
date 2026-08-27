@@ -105941,7 +105941,7 @@ LAB_0047d789:
   p_Var6 = _Tree_comp_alloc<>::_Buynode<>
                      (this_00,(piecewise_construct_t *)this_00,(tuple<> *)&param_1,
                       (tuple<> *)this_00);
-  FUN_004807e0(this_01,&param_1,(pair<> *)pbVar4,p_Var6 + 0x10);
+  std__Tree_Insert_hint(this_01,&param_1,(pair<> *)pbVar4,p_Var6 + 0x10);
   return (vector<> *)(param_1 + 0x28);
 }
 
@@ -106030,7 +106030,7 @@ LAB_0047d869:
   p_Var6 = _Tree_comp_alloc<>::_Buynode<>
                      (this_00,(piecewise_construct_t *)this_00,(tuple<> *)&param_1,
                       (tuple<> *)this_00);
-  FUN_004807e0(this_01,&param_1,(pair<> *)pbVar4,p_Var6 + 0x10);
+  std__Tree_Insert_hint(this_01,&param_1,(pair<> *)pbVar4,p_Var6 + 0x10);
   return (vector<> *)(param_1 + 0x28);
 }
 
@@ -108799,7 +108799,7 @@ LAB_00480169:
   p_Var6 = _Tree_comp_alloc<>::_Buynode<>
                      (this_00,(piecewise_construct_t *)this_00,(tuple<> *)&stack0x00000008,
                       (tuple<> *)this_00);
-  FUN_004807e0(this_01,&stack0x00000008,ppVar4,p_Var6 + 0x10);
+  std__Tree_Insert_hint(this_01,&stack0x00000008,ppVar4,p_Var6 + 0x10);
   *(_Tree_comp_alloc<> **)param_1 = in_stack_00000008;
   param_1[4] = (basic_string<>)0x1;
   return;
@@ -109472,7 +109472,7 @@ std::_Tree_comp_alloc<>::_Buynode<>
 // WARNING: Globals starting with '_' overlap smaller symbols at the same address
 
 undefined4 * __thiscall
-FUN_004807e0(void *this,undefined4 *param_1,pair<> *param_2,_Tree_node<> *param_3)
+std__Tree_Insert_hint(void *this,undefined4 *param_1,pair<> *param_2,_Tree_node<> *param_3)
 
 {
   pair<> pVar1;
