@@ -2740,7 +2740,8 @@ void FUN_00401760(void)
 
 
 
-void FUN_004019b0(void)
+// Dynamic initializer for the OSInterface::aspectOffset global Vec3.
+void _dynamic_initializer_for__aspectOffset__(void)
 
 {
   cocos2d::Vec3::Vec3(&OSInterface::aspectOffset,0.0,0.0,0.0);

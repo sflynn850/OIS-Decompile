@@ -8121,7 +8121,7 @@ void FUN_00401230(void);
 void FUN_00401370(void);
 void FUN_004014f0(void);
 void FUN_00401760(void);
-void FUN_004019b0(void);
+void _dynamic_initializer_for__aspectOffset__(void);
 void `dynamic_initializer_for_'rnr''(void);
 void `dynamic_initializer_for_'RakNet::RakString::freeList''(void);
 void `dynamic_initializer_for_'cleanup''(void);
