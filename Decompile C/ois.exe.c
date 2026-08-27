@@ -2692,14 +2692,16 @@ void FUN_00401370(void)
 
 
 
-void FUN_004014f0(void)
+// Dynamic initializer for the g_gameData global, lazily constructing
+// the GameData singleton (Singleton<GameData>::instance) on first use.
+void _dynamic_initializer_for__g_gameData__(void)
 
 {
   GameData *this;
   void *local_10;
   undefined *puStack_c;
   undefined4 local_8;
-  
+
   local_8 = 0xffffffff;
   puStack_c = &DAT_005bd5e2;
   local_10 = ExceptionList;
