@@ -2588,13 +2588,15 @@ void FUN_00401020(void)
 
 // WARNING: Globals starting with '_' overlap smaller symbols at the same address
 
-void FUN_00401110(void)
+// Dynamic initializer for the 5-element combatDiffStr label array,
+// consumed by GameLogic::setCombatDifficulty(int).
+void _dynamic_initializer_for__combatDiffStr__(void)
 
 {
   void *local_10;
   undefined *puStack_c;
   undefined4 local_8;
-  
+
   local_8 = 0xffffffff;
   puStack_c = &DAT_005b1568;
   local_10 = ExceptionList;
